@@ -6,7 +6,7 @@
 
 **RPG de mesa solo com um Mestre conduzido por IA, que narra, improvisa e reage a cada escolha sua. O mundo é perigoso, belo e vivo.**
 
-[![status](https://img.shields.io/badge/status-NA%20GOOGLE%20PLAY-3ddc84?style=for-the-badge)](https://play.google.com/store/apps/details?id=com.paulo.vorath_rpg)
+[![status](https://img.shields.io/badge/status-%C3%80%20VENDA-bf5af2?style=for-the-badge)](https://play.google.com/store/apps/details?id=com.paulo.vorath_rpg)
 &nbsp;
 [![Plataforma](https://img.shields.io/badge/Android-9F1239?style=for-the-badge&logo=android&logoColor=white)](https://play.google.com/store/apps/details?id=com.paulo.vorath_rpg)
 
