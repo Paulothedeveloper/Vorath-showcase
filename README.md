@@ -48,19 +48,19 @@ Sem marcar mesa. Sem grupo. Sem trilho. Só você, o dado e a escuridão.
 
 ## Como funciona
 
-O Vorath é **grátis pra começar**. Cada palavra do Mestre custa energia (os **tokens**) e você tem várias formas de manter a chama acesa, sem nunca ser obrigado a pagar pra jogar:
+O Vorath é **grátis pra começar**. Cada palavra do Mestre custa energia (a **Essência**) e você tem várias formas de manter a chama acesa, sem nunca ser obrigado a pagar pra jogar:
 
-- **100 tokens grátis** ao entrar: já dá pra sentir o mundo respirar.
-- **+5 tokens** por anúncio assistido (até 5 por dia). Paciência também vira ouro.
-- **Pacotes de tokens**, uma compra só, sem assinatura: quanto maior o pacote, mais barato o token:
-  | Pacote | Tokens | Preço |
+- **100 de Essência grátis** ao entrar: já dá pra sentir o mundo respirar.
+- **+5 de Essência** por anúncio assistido (até 5 por dia). Paciência também vira ouro.
+- **Pacotes de Essência**, uma compra só, sem assinatura: quanto maior o pacote, mais barata a Essência:
+  | Pacote | Essência | Preço |
   |---|---|---|
   | Faísca | 100 | **R$ 4,90** |
   | Bolsa | 300 | **R$ 12,90** |
   | Saco · popular | 1.000 | **R$ 34,90** |
   | Baú · melhor valor | 3.000 | **R$ 79,90** |
 
-> As ilustrações de cena são geradas **de graça**, sem gastar seus tokens.
+> As ilustrações de cena são geradas **de graça**, sem gastar sua Essência.
 
 ## Veja o Mestre em ação
 
