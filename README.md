@@ -6,11 +6,11 @@
 
 **RPG de mesa solo com um Mestre conduzido por IA, que narra, improvisa e reage a cada escolha sua. O mundo é perigoso, belo e vivo.**
 
-[![status](https://img.shields.io/badge/status-%C3%80%20VENDA-bf5af2?style=for-the-badge)](https://github.com/Paulothedeveloper/vorath-releases/releases/latest)
+[![status](https://img.shields.io/badge/status-NA%20GOOGLE%20PLAY-3ddc84?style=for-the-badge)](https://play.google.com/store/apps/details?id=com.paulo.vorath_rpg)
 &nbsp;
-[![Plataforma](https://img.shields.io/badge/Android-9F1239?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Paulothedeveloper/vorath-releases/releases/latest)
+[![Plataforma](https://img.shields.io/badge/Android-9F1239?style=for-the-badge&logo=android&logoColor=white)](https://play.google.com/store/apps/details?id=com.paulo.vorath_rpg)
 
-[![Baixar — APK](https://img.shields.io/badge/⬇%20Baixar%20agora%20(APK)-9F1239?style=for-the-badge)](https://github.com/Paulothedeveloper/vorath-releases/releases/latest)
+[![Baixar — APK](https://img.shields.io/badge/⬇%20Baixar%20na%20Google%20Play-3ddc84?style=for-the-badge)](https://play.google.com/store/apps/details?id=com.paulo.vorath_rpg)
 
 [![Site](https://img.shields.io/badge/🌐%20Ver%20o%20site-0b0809?style=for-the-badge)](https://vorath-8199b.web.app)
 &nbsp;
@@ -78,13 +78,12 @@ O Vorath é **grátis pra começar**. Cada palavra do Mestre custa energia (os *
 
 ## Baixar
 
-O Vorath está em **beta** para Android: baixe o **APK** aberto abaixo. Também em **teste fechado na Google Play**; publicação pública em breve.
+O Vorath está **no ar na Google Play** (Android). Versão iOS em breve.
 
-**[Baixar a última versão (APK)](https://github.com/Paulothedeveloper/vorath-releases/releases/latest)**
+**[Baixar na Google Play](https://play.google.com/store/apps/details?id=com.paulo.vorath_rpg)**
 
-1. Abra o link acima e baixe o **APK** da última release.
-2. Instale no Android (permita instalar de "fontes desconhecidas").
-3. Abra, crie seu herói e forje sua lenda. Os primeiros 100 tokens são por conta da casa.
+1. Abra o link acima e instale pela Google Play.
+2. Abra, crie seu herói e forje sua lenda. Os primeiros 100 de Essência são por conta da casa.
 
 **Saiba mais:** [paulocodex.com/p/vorath](https://paulocodex.com/p/vorath)
 
