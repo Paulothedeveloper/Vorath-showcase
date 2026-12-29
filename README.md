@@ -82,7 +82,7 @@ O Vorath é **grátis pra começar**. A conversa gasta **Essência**, e você es
 | Android | **No ar na Google Play:** [abrir a página do Vorath](https://play.google.com/store/apps/details?id=com.paulo.vorath_rpg) |
 | iOS | **Em breve.** A versão para iPhone está em testes (TestFlight) e ainda não está na App Store. |
 
-**Saiba mais:** [site do Vorath](https://vorath-8199b.web.app) · [paulocodex.com/p/vorath](https://paulocodex.com/p/vorath)
+**Saiba mais:** [site do Vorath](https://vorath-8199b.web.app)
 
 ## Como se joga
 
@@ -105,7 +105,7 @@ O app usa conta (Apple, Google ou e-mail). Anúncios premiados são opcionais e 
 
 ## Sobre o desenvolvedor
 
-<img src="https://paulocodex.com/products/paulo.jpg" alt="Paulo Adriel" width="130" align="left" style="margin-right:18px;border-radius:12px" />
+<img src="assets/paulo.jpg" alt="Paulo Adriel" width="130" align="left" style="margin-right:18px;border-radius:12px" />
 
 **Paulo Adriel** é produtor de vídeo e desenvolvedor indie brasileiro. Construo o produto **e** a apresentação dele (código e identidade visual, motion e material de lançamento) do zero ao ar. Trabalho de forma aberta e escuto quem usa. Estúdio [**Paulocodex**](https://paulocodex.com).
 
