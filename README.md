@@ -1,104 +1,113 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="Vorath RPG" width="520" />
+<img src="assets/logo.png" alt="Vorath RPG" width="460" />
 
 # Vorath RPG
 
 **RPG de mesa solo com um Mestre conduzido por IA, que narra, improvisa e reage a cada escolha sua. O mundo é perigoso, belo e vivo.**
 
-[![status](https://img.shields.io/badge/status-%C3%80%20VENDA-bf5af2?style=for-the-badge)](https://play.google.com/store/apps/details?id=com.paulo.vorath_rpg)
+[![versão](https://img.shields.io/badge/vers%C3%A3o-0.49.0%20(103)-C9A24B?style=for-the-badge&labelColor=0A0A0A)](https://vorath-8199b.web.app)
 &nbsp;
-[![Plataforma](https://img.shields.io/badge/Android-9F1239?style=for-the-badge&logo=android&logoColor=white)](https://play.google.com/store/apps/details?id=com.paulo.vorath_rpg)
-
-[![Baixar — APK](https://img.shields.io/badge/⬇%20Baixar%20na%20Google%20Play-3ddc84?style=for-the-badge)](https://play.google.com/store/apps/details?id=com.paulo.vorath_rpg)
-
-[![Site](https://img.shields.io/badge/🌐%20Ver%20o%20site-0b0809?style=for-the-badge)](https://vorath-8199b.web.app)
+[![Android](https://img.shields.io/badge/Android-no%20ar%20na%20Google%20Play-FF5A1F?style=for-the-badge&logo=googleplay&logoColor=white&labelColor=0A0A0A)](https://play.google.com/store/apps/details?id=com.paulo.vorath_rpg)
 &nbsp;
-[![Trailer](https://img.shields.io/badge/▶%20Trailer-C62433?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/UDsYcH6cfBI)
+[![iOS](https://img.shields.io/badge/iOS-em%20breve-6b6258?style=for-the-badge&logo=apple&logoColor=white&labelColor=0A0A0A)](https://vorath-8199b.web.app)
+
+[![Baixar na Google Play](https://img.shields.io/badge/Baixar%20na%20Google%20Play-C9A24B?style=for-the-badge&labelColor=0A0A0A)](https://play.google.com/store/apps/details?id=com.paulo.vorath_rpg)
+&nbsp;
+[![Site](https://img.shields.io/badge/Ver%20o%20site-0A0A0A?style=for-the-badge&labelColor=0A0A0A&color=C9A24B)](https://vorath-8199b.web.app)
+&nbsp;
+[![Trailer](https://img.shields.io/badge/Trailer-YouTube-C62433?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/UDsYcH6cfBI)
 
 </div>
 
 ---
 
-Um Mestre de mesa que nunca dorme, nunca falta e nunca repete a mesma história. Você cria um herói, descreve o mundo, e o **Vorath** (o Mestre conduzido por IA) tece uma campanha de fantasia sombria feita só pra você: com dados de verdade, ficha viva, consequências permanentes e um mundo que segue seu próprio rumo enquanto você decide o seu.
+Um Mestre de mesa que nunca dorme, nunca falta e nunca repete a mesma história. Você cria um herói, descreve o mundo, e o **Vorath** (o Mestre conduzido por IA) tece uma campanha de fantasia sombria feita só pra você, com dados de verdade, ficha viva, consequências permanentes e um mundo que segue o próprio rumo enquanto você decide o seu.
 
 Sem marcar mesa. Sem grupo. Sem trilho. Só você, o dado e a escuridão.
 
-## Por que jogar
+## O que o app tem hoje (0.49.0, build 103)
 
-- **Campanha solo infinita:** nada de fim de roteiro. A história nasce das suas escolhas e continua enquanto você quiser, salva automaticamente. Comece de novo num mundo completamente diferente quando bem entender.
-- **Um Mestre que reage de verdade:** o Vorath narra em prosa de grimório, dá voz a NPCs com vontade própria, cobra suas decisões e não tem pena. Escolhas erradas machucam; escolhas espertas viram lenda.
-- **26 sistemas de RPG de verdade:** atributos, EXP e nível, **evolução de classe estilo Ragnarök**, craft (ferreiro/alquimista), ouro e comércio, raridade de itens (comum → mítico), runas e aprimoramento +N, magia, sorte/karma/renome, facções (reinos, clãs, religiões, lealdade e traição), missões, eventos aleatórios, maldições e enfermidades.
-- **Dados 3D honestos:** o d20 rola na tela, girando de verdade. O Mestre rola sozinho quando a cena exige. Nada de resultado maquiado.
-- **Mapa com fog of war:** o mundo se revela conforme você explora. O escuro esconde o que você ainda não teve coragem de enfrentar.
-- **Companheiros, pets e montarias:** recrute aliados, crie vínculos, evolua bichos de estimação e montarias que crescem junto com a sua lenda.
-- **Combate profundo:** HP/MP/SP/Vigor/CA/Ouro, dano, crítico, descanso, barra de vida dos inimigos, **bosses e mini-bosses**, dungeons e desafios. Loot que os monstros deixam cair.
-- **Tudo ilustrado:** classes, raças, gêneros de mundo, habilidades, itens e páginas de cena no estilo livro. Fantasia sombria em vermelho-lava e ouro rúnico, sem um único emoji.
-- **Do seu jeito:** jogue em **tema escuro ou claro (pergaminho)** e em **5 idiomas** (português, inglês, espanhol, francês, alemão). O Mestre narra na sua língua.
+- **Campanha solo sem fim:** a história nasce das suas escolhas, é salva no aparelho e continua enquanto você quiser. Várias campanhas em paralelo.
+- **Um Mestre que reage de verdade:** prosa de grimório, NPCs com vontade própria, decisões que cobram o preço. O Mestre narra no seu idioma.
+- **Dados honestos:** o d20 rola na tela. Quando a cena exige, o Mestre pede a rolagem e o resultado vale.
+- **Herói de verdade:** 18 raças com bônus de atributo e poder racial, classes com evolução (níveis 5, 10 e 15), 12 status como veneno, medo e maldição, com salvaguarda e cura por item, curandeiro ou templo.
+- **Mundo e combate:** mapa que se revela conforme você explora, companheiros, estalagem, curandeiro, templo e loja da cidade cobrando em ouro, com o total à vista antes de confirmar.
+- **Sete idiomas:** português, inglês, espanhol, francês, alemão, chinês simplificado e chinês tradicional.
+- **Entrar com Apple, Google ou e-mail:** a conta guarda sua Essência na nuvem.
+- **Tema escuro ou claro (pergaminho)**, com a identidade nova: d20 dourado e brasa sobre carvão.
 
-## O Sigilo do Mestre
+## Essência, a moeda da conversa
 
-<div align="center">
+O Vorath é **grátis pra começar**. A conversa gasta **Essência**, e você escolhe como mantê-la:
 
-<img src="assets/sigil.png" alt="O Sigilo de Vorath" width="230" />
+- **60 de Essência de boas-vindas** ao entrar na conta.
+- **Cada mensagem ao Mestre custa 12 de Essência.** Rolar o dado é de graça.
+- **Anúncio premiado opcional: +3 de Essência por anúncio** (até 10 por dia). Nenhum anúncio interrompe a história.
+- **Pacotes de Essência**, compra única e sem assinatura:
 
-*Uma lâmina de obsidiana coroada de asas e fogo. Onde o sigilo arde, o Mestre observa.*
-
-</div>
-
-## Como funciona
-
-O Vorath é **grátis pra começar**. Cada palavra do Mestre custa energia (a **Essência**) e você tem várias formas de manter a chama acesa, sem nunca ser obrigado a pagar pra jogar:
-
-- **100 de Essência grátis** ao entrar: já dá pra sentir o mundo respirar.
-- **+5 de Essência** por anúncio assistido (até 5 por dia). Paciência também vira ouro.
-- **Pacotes de Essência**, uma compra só, sem assinatura: quanto maior o pacote, mais barata a Essência:
   | Pacote | Essência | Preço |
   |---|---|---|
   | Faísca | 100 | **R$ 4,90** |
   | Bolsa | 300 | **R$ 12,90** |
-  | Saco · popular | 1.000 | **R$ 34,90** |
-  | Baú · melhor valor | 3.000 | **R$ 79,90** |
+  | Saco | 1.000 | **R$ 34,90** |
+  | Baú | 3.000 | **R$ 79,90** |
 
-> As ilustrações de cena são geradas **de graça**, sem gastar sua Essência.
+- Quem usa a **própria chave de IA** (modo avançado, opcional) gasta menos Essência por mensagem.
 
-## Veja o Mestre em ação
+## Veja o app (capturas reais)
 
 <div align="center">
 
-<img src="assets/shot-mestre.png" width="200" alt="O Mestre conduz a narrativa" />
+<img src="assets/capturas/home-pt.jpg" width="190" alt="Início: retomar a crônica" />
 &nbsp;
-<img src="assets/shot-classe.png" width="200" alt="Escolha sua classe" />
+<img src="assets/capturas/presagio-pt.jpg" width="190" alt="Presságio: um anúncio curto rende +3 de Essência" />
 &nbsp;
-<img src="assets/shot-mundo.png" width="200" alt="Crie seu mundo" />
+<img src="assets/capturas/raca-en.jpg" width="190" alt="Escolha de raça (tela em inglês)" />
+
+<img src="assets/capturas/combate-en.jpg" width="190" alt="O Mestre pede a rolagem (tela em inglês)" />
 &nbsp;
-<img src="assets/shot-status.png" width="200" alt="Distribua seus atributos" />
+<img src="assets/capturas/ficha-en.jpg" width="190" alt="Ficha do herói (tela em inglês)" />
+&nbsp;
+<img src="assets/capturas/mundo-en.jpg" width="190" alt="Mapa do mundo e loja da cidade (tela em inglês)" />
+
+<sub>Capturas do app de verdade (Android). As três primeiras: início e presságio em português, build 103. As demais: tela em inglês, da ficha da Google Play. Capturas do iOS entram quando a versão sair.</sub>
 
 </div>
 
 ## Baixar
 
-O Vorath está **no ar na Google Play** (Android). Versão iOS em breve.
+| Plataforma | Estado |
+|---|---|
+| Android | **No ar na Google Play:** [abrir a página do Vorath](https://play.google.com/store/apps/details?id=com.paulo.vorath_rpg) |
+| iOS | **Em breve.** A versão para iPhone está em testes (TestFlight) e ainda não está na App Store. |
 
-**[Baixar na Google Play](https://play.google.com/store/apps/details?id=com.paulo.vorath_rpg)**
-
-1. Abra o link acima e instale pela Google Play.
-2. Abra, crie seu herói e forje sua lenda. Os primeiros 100 de Essência são por conta da casa.
-
-**Saiba mais:** [paulocodex.com/p/vorath](https://paulocodex.com/p/vorath)
+**Saiba mais:** [site do Vorath](https://vorath-8199b.web.app) · [paulocodex.com/p/vorath](https://paulocodex.com/p/vorath)
 
 ## Como se joga
 
-1. **Crie seu herói:** nome, idade, gênero e traços físicos; raça e classe (cada uma ilustrada); alinhamento (14 variações que mudam a história) e 27 pontos de atributo. Sem ideia? Use um preset de história.
+1. **Crie seu herói:** nome, raça, classe, alinhamento e pontos de atributo (ou use um preset de história).
 2. **Molde o mundo:** escolha os gêneros (fantasia sombria, grimdark, terror, isekai, pós-apocalíptico e mais) e o cenário inicial.
-3. **Viva a campanha:** converse com o Mestre, aja, role o dado, gerencie a ficha, explore o mapa, recrute companheiros e enfrente o que a escuridão guarda.
-4. **Continue:** várias campanhas em paralelo, tudo salvo automaticamente.
+3. **Viva a campanha:** converse com o Mestre, aja, role o dado, gerencie a ficha, explore o mapa e enfrente o que a escuridão guarda.
+4. **Continue:** tudo salvo automaticamente; é preciso internet para falar com o Mestre.
+
+## Privacidade e dados
+
+O app usa conta (Apple, Google ou e-mail). Anúncios premiados são opcionais e servidos pelo Google AdMob, que pode usar o identificador de publicidade; onde a lei exige, o app pede o seu consentimento antes. Detalhes: [Política de Privacidade](https://vorath-8199b.web.app/privacidade) · [Termos](https://vorath-8199b.web.app/termos) · [Suporte e exclusão de conta](https://vorath-8199b.web.app/suporte).
+
+## In English
+
+**Vorath RPG** is a solo tabletop RPG where an AI Game Master narrates, improvises and reacts to every choice. Dark fantasy, honest d20 rolls, a living hero sheet and a world that keeps moving. Seven languages (Portuguese, English, Spanish, French, German, Simplified and Traditional Chinese), sign in with Apple, Google or e-mail. Version 0.49.0 (build 103).
+
+- Free to start: 60 Essence on sign-up. Each Game Master message costs 12 Essence; an optional rewarded ad gives +3 Essence (up to 10 a day); one-time packs of 100 / 300 / 1,000 / 3,000 Essence, no subscription.
+- **Android:** [live on Google Play](https://play.google.com/store/apps/details?id=com.paulo.vorath_rpg). **iOS:** coming soon (in testing, not yet on the App Store).
+- [Privacy](https://vorath-8199b.web.app/privacy) · [Terms](https://vorath-8199b.web.app/terms)
 
 ## Sobre o desenvolvedor
 
 <img src="https://paulocodex.com/products/paulo.jpg" alt="Paulo Adriel" width="130" align="left" style="margin-right:18px;border-radius:12px" />
 
-**Paulo Adriel** é produtor de vídeo e desenvolvedor indie brasileiro. Construo o produto **e** a apresentação dele (código + identidade visual, motion e material de lançamento) do zero ao ar em 30 dias. Trabalho de forma aberta e escuto quem usa. Estúdio [**Paulocodex**](https://paulocodex.com).
+**Paulo Adriel** é produtor de vídeo e desenvolvedor indie brasileiro. Construo o produto **e** a apresentação dele (código e identidade visual, motion e material de lançamento) do zero ao ar. Trabalho de forma aberta e escuto quem usa. Estúdio [**Paulocodex**](https://paulocodex.com).
 
 <br clear="left" />
 
@@ -106,9 +115,9 @@ O Vorath está **no ar na Google Play** (Android). Versão iOS em breve.
 
 <div align="center">
 
-[Site](https://vorath-8199b.web.app) &nbsp;·&nbsp; [Trailer](https://youtu.be/UDsYcH6cfBI) &nbsp;·&nbsp; [Privacidade](https://vorath-8199b.web.app/privacidade) · [EN](https://vorath-8199b.web.app/privacy) &nbsp;·&nbsp; [Termos](https://vorath-8199b.web.app/termos) · [EN](https://vorath-8199b.web.app/terms)
+[Site](https://vorath-8199b.web.app) &nbsp;·&nbsp; [Trailer](https://youtu.be/UDsYcH6cfBI) &nbsp;·&nbsp; [Privacidade](https://vorath-8199b.web.app/privacidade) &nbsp;·&nbsp; [Termos](https://vorath-8199b.web.app/termos)
 
-📧 [contato@paulocodex.com](mailto:contato@paulocodex.com) &nbsp;·&nbsp; 🌐 [paulocodex.com](https://paulocodex.com) &nbsp;·&nbsp; 📸 [Instagram](https://instagram.com/paulodev.codex) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/paulo-adriel/) &nbsp;·&nbsp; 🐙 [github.com/Paulothedeveloper](https://github.com/Paulothedeveloper)
+contato@paulocodex.com &nbsp;·&nbsp; [paulocodex.com](https://paulocodex.com) &nbsp;·&nbsp; [Instagram](https://instagram.com/paulodev.codex) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/paulo-adriel/) &nbsp;·&nbsp; [github.com/Paulothedeveloper](https://github.com/Paulothedeveloper)
 
 _Repositório de **apresentação pública**: o código-fonte é fechado. Nada de dado ou segredo aqui._
 
