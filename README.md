@@ -117,7 +117,7 @@ O app usa conta (Apple, Google ou e-mail). Anúncios premiados são opcionais e 
 
 [Site](https://vorath-8199b.web.app) &nbsp;·&nbsp; [Trailer](https://youtu.be/UDsYcH6cfBI) &nbsp;·&nbsp; [Privacidade](https://vorath-8199b.web.app/privacidade) &nbsp;·&nbsp; [Termos](https://vorath-8199b.web.app/termos)
 
-contato@paulocodex.com &nbsp;·&nbsp; [paulocodex.com](https://paulocodex.com) &nbsp;·&nbsp; [Instagram](https://instagram.com/paulodev.codex) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/paulo-adriel/) &nbsp;·&nbsp; [github.com/Paulothedeveloper](https://github.com/Paulothedeveloper)
+contato@paulocodex.com &nbsp;·&nbsp; [Página do produto](https://paulocodex.com/vorath) &nbsp;·&nbsp; [Todos os projetos](https://paulocodex.com/projetos) &nbsp;·&nbsp; [Instagram](https://instagram.com/paulodev.codex) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/paulo-adriel/) &nbsp;·&nbsp; [github.com/Paulothedeveloper](https://github.com/Paulothedeveloper)
 
 _Repositório de **apresentação pública**: o código-fonte é fechado. Nada de dado ou segredo aqui._
 
