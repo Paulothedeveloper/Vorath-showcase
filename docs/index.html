@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vorath RPG: RPG de mesa solo com Mestre de IA | PauloCodex</title>
+<meta name="description" content="Vorath é um RPG de mesa para jogar sozinho. Um Mestre conduzido por IA narra, improvisa e reage a cada escolha. d20 de verdade, 7 idiomas. No ar na Google Play.">
+<meta property="og:title" content="Vorath RPG">
+<meta property="og:description" content="Sua mesa de RPG, o Mestre é uma IA. No ar na Google Play.">
+<meta property="og:image" content="img/social-preview.png">
+<meta name="theme-color" content="#E4FF30">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="motion.css">
+<style>
+@font-face{font-family:"Alca";src:url("fonts/Alca-variavel.ttf") format("truetype");font-weight:400;font-stretch:50% 200%;font-display:swap}
+@font-face{font-family:"Onest";src:url("fonts/Onest.ttf") format("truetype");font-weight:100 900;font-display:swap}
+:root{--amarelo:#E4FF30;--azul:#5B23FF;--escuro:#362F4F;--branco:#FFFFFF;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:"Onest",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:400;font-size:18px;line-height:1.55;color:var(--escuro);background:var(--amarelo);-webkit-text-size-adjust:100%}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+.alca{font-family:"Alca",Impact,sans-serif;font-weight:400;font-stretch:150%;text-transform:uppercase;line-height:1.05;letter-spacing:.01em;overflow-wrap:anywhere}
+h1.alca{font-size:clamp(32px,6.2vw,84px)}
+h2.alca{font-size:clamp(26px,4.4vw,56px);margin-bottom:.5em}
+h3{font-weight:800;font-size:1.15rem;margin-bottom:.3em}
+.on-dark [data-selecao]{--c:var(--amarelo)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--pad)}
+section{padding:clamp(48px,8vw,104px) 0;position:relative;overflow:hidden}
+.bg-amarelo{background:var(--amarelo)}.bg-branco{background:var(--branco)}.bg-escuro{background:var(--escuro);color:var(--branco)}
+header{background:var(--amarelo);position:sticky;top:0;z-index:20;border-bottom:4px solid var(--escuro)}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:76px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.brand img{width:150px;height:auto}
+nav{display:flex;gap:18px;margin-left:auto;font-weight:700;font-size:.95rem;flex-wrap:wrap}
+nav a{text-decoration:none;border-bottom:3px solid transparent}
+nav a:hover,nav a:focus-visible{border-bottom-color:var(--azul)}
+.btn{display:inline-block;background:var(--azul);color:var(--branco);font-weight:800;text-decoration:none;padding:16px 28px;border:4px solid var(--azul);font-size:1.05rem;cursor:pointer;transition:transform .12s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--escuro)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:4px solid var(--azul);outline-offset:3px}
+.btn.sm{padding:10px 18px;font-size:.95rem}
+.btn.ghost{background:transparent;color:var(--escuro);border-color:var(--escuro)}
+.badge{display:inline-block;font-weight:800;font-size:.8rem;background:var(--escuro);color:var(--branco);padding:2px 8px;vertical-align:middle;margin-left:6px;letter-spacing:.04em}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,5vw,64px);align-items:center}
+.hero p.lead{font-size:clamp(18px,2vw,22px);margin:22px 0 28px;font-weight:600;max-width:34em}
+.cta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.cta-note{font-size:.9rem;font-weight:600;margin-top:14px}
+.hero-phone{position:relative;justify-self:center;width:min(100%,300px)}
+.hero-phone .cursor{position:absolute;width:64px;left:-36px;top:58%}
+.mancha{position:absolute;right:-60px;top:0;height:100%;width:auto;pointer-events:none;z-index:0}
+.hero .wrap>*{position:relative;z-index:1}
+.phone{background:var(--escuro);padding:10px;border-radius:38px;box-shadow:0 0 0 0 transparent}
+.phone img{border-radius:28px;width:100%;height:auto;background:var(--escuro)}
+.cols{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.cols p+p{margin-top:1em}
+.fact{border:4px solid var(--escuro);padding:24px;background:var(--branco)}
+.fact ul{padding-left:1.1em}
+.gallery{display:flex;gap:22px;overflow-x:auto;padding:14px 4px 28px;scroll-snap-type:x mandatory}
+.gallery figure{flex:0 0 clamp(200px,24vw,250px);scroll-snap-align:start}
+.gallery button{all:unset;cursor:zoom-in;display:block;width:100%}
+.gallery button:focus-visible{outline:4px solid var(--azul);outline-offset:4px}
+.gallery figcaption{margin-top:12px;font-weight:600;font-size:.92rem;color:var(--escuro)}
+.note{font-size:.92rem;font-weight:600;margin-top:6px}
+.plans{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:28px}
+.plan{padding:28px;border:4px solid var(--escuro)}
+.plan.free{background:var(--branco);color:var(--escuro)}
+.plan.pro{background:var(--escuro);color:var(--branco);border-color:var(--escuro)}
+.plan h3{font-family:"Alca",Impact,sans-serif;font-stretch:150%;text-transform:uppercase;font-weight:400;font-size:1.7rem;margin-bottom:.4em}
+.plan ul{padding-left:1.1em}.plan li{margin:.3em 0}
+.plan .tag{font-weight:800;margin-bottom:12px;display:block}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:28px}
+.card{border:4px solid var(--escuro);padding:22px;background:var(--branco)}
+.card.alt{background:var(--escuro);color:var(--branco)}
+.card p{font-size:.98rem}
+.chips{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.chip{border:4px solid var(--escuro);padding:6px 16px;font-weight:800;background:var(--branco)}
+.on-dark .chip{border-color:var(--amarelo);background:transparent;color:var(--branco)}
+.priv li{margin:.5em 0}
+.priv ul{list-style:none;padding:0}
+.priv li::before{content:"";display:inline-block;width:12px;height:12px;background:var(--amarelo);margin-right:12px}
+.final{text-align:left}
+.letreiro{font-size:clamp(28px,6vw,64px);margin-top:36px}
+.links{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;font-weight:700}
+footer{background:var(--escuro);color:var(--branco);padding:36px 0 44px;font-size:.92rem}
+footer .wrap{display:flex;gap:28px;flex-wrap:wrap;align-items:flex-start;justify-content:space-between}
+footer img{width:150px}
+footer p{max-width:46em}
+dialog{border:0;background:transparent;padding:0;max-width:min(92vw,520px);max-height:92vh}
+dialog::backdrop{background:var(--escuro)}
+dialog img{max-height:86vh;width:auto;margin:0 auto;border:10px solid var(--escuro);border-radius:30px;background:var(--escuro)}
+dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color:var(--escuro);border:4px solid var(--escuro);font:800 1rem "Onest",system-ui;padding:8px 14px;cursor:pointer}
+@media (max-width:900px){
+ .hero .wrap,.cols,.plans{grid-template-columns:1fr}
+ .grid{grid-template-columns:repeat(2,1fr)}
+ .hero-phone{width:min(100%,260px)}
+ .mancha{height:30%;top:auto;bottom:0;right:-30px}
+ nav{display:none}
+ header .wrap{justify-content:space-between}
+}
+@media (max-width:560px){
+ body{font-size:17px}
+ .grid{grid-template-columns:1fr}
+ .brand img{width:130px}
+ .mancha{height:22%;right:-40px}
+ .btn{width:100%;text-align:center}
+}
+@media(hover:hover) and (pointer:fine){.mo .hero-phone .cursor{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+.letreiro{font-size:clamp(28px,6vw,64px);margin-top:36px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:28px}
+.stat{border:4px solid var(--escuro);padding:22px;background:var(--branco)}
+.stat b{display:block;font-family:"Alca",Impact,sans-serif;font-size:clamp(40px,6vw,72px);line-height:1;font-weight:400}
+@media(max-width:560px){.stats{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <a class="brand" href="#topo" aria-label="PauloCodex"><img src="img/paulocodex-horizontal-escuro.svg" alt="paulocodex" width="150" height="50"></a>
+  <nav aria-label="Seções"><a href="#telas">Telas</a><a href="#como">Como se joga</a><a href="#essencia">Essência</a><a href="#privacidade">Privacidade</a></nav>
+  <a class="btn sm" href="https://play.google.com/store/apps/details?id=com.paulo.vorath_rpg">Baixar na Google Play</a>
+ </div>
+</header>
+<main id="topo">
+<section class="bg-amarelo hero">
+ <img class="mancha" src="img/mancha.svg" alt="">
+ <div class="wrap">
+  <div>
+   <h1 class="alca">Sua mesa de RPG, o Mestre é uma <span data-selecao>IA</span></h1>
+   <p class="lead">Vorath é um RPG de mesa para jogar sozinho. Um Mestre conduzido por IA narra, improvisa e reage a cada escolha sua. Fantasia sombria, d20 de verdade, 7 idiomas. Sem grupo e sem hora marcada.</p>
+   <div class="cta-row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.paulo.vorath_rpg">Baixar na Google Play</a><a class="btn ghost" href="#telas">Ver as telas</a></div>
+   <p class="cta-note">Android no ar na Google Play. iPhone em revisão na Apple: ainda não está na App Store.</p>
+  </div>
+  <div class="hero-phone"><div class="phone" data-cursor="você"><img src="img/capturas/narration.jpg" alt="Tela do Vorath: o Mestre narra a cena e oferece opções de ação" width="400" height="800"></div></div>
+ </div>
+</section>
+<section class="bg-branco" id="como"><div class="wrap">
+ <h2 class="alca">Como se <span data-selecao>joga</span></h2>
+ <div class="grid">
+  <div class="card" data-reveal><h3>1. Crie o herói</h3><p>Raça, classe, gêneros do mundo e pontos de atributo, ou comece por um enredo pronto.</p></div>
+  <div class="card alt" data-reveal="2"><h3>2. Converse com o Mestre</h3><p>Toque numa opção ou escreva o que seu herói faz.</p></div>
+  <div class="card" data-reveal="3"><h3>3. Role o d20</h3><p>Em combate e testes o Mestre pede o dado; o resultado entra na história. Personagens e campanhas ficam no seu aparelho.</p></div>
+ </div>
+ <div class="stats">
+  <div class="stat" data-reveal><b data-contador="7">7</b>idiomas</div>
+  <div class="stat" data-reveal="2"><b data-contador="20">20</b>faces no dado que decide</div>
+  <div class="stat" data-reveal="3"><b data-contador="60">+60</b>de Essência ao entrar com a conta</div>
+ </div>
+</div></section>
+<section class="bg-amarelo" id="telas"><div class="wrap">
+ <h2 class="alca">O app <span data-selecao>real</span></h2>
+ <p>Capturas reais do app (Android, versão 0.49.0), sem edição de interface. O texto do Mestre nestas imagens vem de uma IA de teste, só para a demonstração. Toque numa tela para ampliar.</p>
+ <div class="gallery" role="list">
+<figure role="listitem" data-reveal><button type="button" data-src="img/capturas/login.jpg" data-alt="Entrada: Google ou e-mail, confirmação de 18 anos"><div class="phone"><img loading="lazy" src="img/capturas/login.jpg" alt="Entrada: Google ou e-mail, confirmação de 18 anos" width="400" height="800"></div></button><figcaption>Entrada: Google ou e-mail, confirmação de 18 anos</figcaption></figure>
+<figure role="listitem" data-reveal><button type="button" data-src="img/capturas/home.jpg" data-alt="Início: retomar a crônica ou criar campanha"><div class="phone"><img loading="lazy" src="img/capturas/home.jpg" alt="Início: retomar a crônica ou criar campanha" width="400" height="800"></div></button><figcaption>Início: retomar a crônica ou criar campanha</figcaption></figure>
+<figure role="listitem" data-reveal><button type="button" data-src="img/capturas/race.jpg" data-alt="Raça e classe: bônus, passivas e poder racial"><div class="phone"><img loading="lazy" src="img/capturas/race.jpg" alt="Raça e classe: bônus, passivas e poder racial" width="400" height="800"></div></button><figcaption>Raça e classe: bônus, passivas e poder racial</figcaption></figure>
+<figure role="listitem" data-reveal><button type="button" data-src="img/capturas/numbers.jpg" data-alt="Herói em números: atributos e vitais"><div class="phone"><img loading="lazy" src="img/capturas/numbers.jpg" alt="Herói em números: atributos e vitais" width="400" height="800"></div></button><figcaption>Herói em números: atributos e vitais</figcaption></figure>
+<figure role="listitem" data-reveal><button type="button" data-src="img/capturas/narration.jpg" data-alt="O Mestre narra e oferece opções"><div class="phone"><img loading="lazy" src="img/capturas/narration.jpg" alt="O Mestre narra e oferece opções" width="400" height="800"></div></button><figcaption>O Mestre narra e oferece opções</figcaption></figure>
+<figure role="listitem" data-reveal><button type="button" data-src="img/capturas/combat.jpg" data-alt="O Mestre pede a rolagem: d20 contra a dificuldade"><div class="phone"><img loading="lazy" src="img/capturas/combat.jpg" alt="O Mestre pede a rolagem: d20 contra a dificuldade" width="400" height="800"></div></button><figcaption>O Mestre pede a rolagem: d20 contra a dificuldade</figcaption></figure>
+<figure role="listitem" data-reveal><button type="button" data-src="img/capturas/sheet.jpg" data-alt="Ficha do herói"><div class="phone"><img loading="lazy" src="img/capturas/sheet.jpg" alt="Ficha do herói" width="400" height="800"></div></button><figcaption>Ficha do herói</figcaption></figure>
+<figure role="listitem" data-reveal><button type="button" data-src="img/capturas/shop.jpg" data-alt="Loja de Essência: saldo e presságio"><div class="phone"><img loading="lazy" src="img/capturas/shop.jpg" alt="Loja de Essência: saldo e presságio" width="400" height="800"></div></button><figcaption>Loja de Essência: saldo e presságio</figcaption></figure>
+ </div>
+</div></section>
+<section class="bg-branco" id="essencia"><div class="wrap">
+ <h2 class="alca">Essência, a <span data-selecao>moeda</span></h2>
+ <div class="plans">
+  <div class="plan free" data-reveal data-cursor="grátis"><h3>Ganhe</h3><ul><li>Ao entrar com sua conta (1 vez por aparelho): +60</li><li>Anúncio premiado, opcional (até 10 por dia): +3</li></ul></div>
+  <div class="plan pro" data-reveal="2" data-cursor="custo"><h3>Gaste</h3><ul><li>Cada mensagem ao Mestre: −12 (rolar o dado é grátis)</li><li>Pacotes: 100 · 300 · 1.000 · 3.000 (+100 na 1ª compra)</li></ul></div>
+ </div>
+ <p class="note">Preços dos pacotes na Google Play Brasil: R$ 4,89 · R$ 12,99 · R$ 34,99 · R$ 79,99. Cada loja define o valor final.</p>
+</div></section>
+<section class="bg-escuro on-dark priv" id="privacidade"><div class="wrap">
+ <h2 class="alca">Privacidade e <span data-selecao>IA</span></h2>
+ <ul>
+  <li>No aparelho: personagens, campanhas, retratos, mapa e ícones.</li>
+  <li>No servidor e em terceiros: conta e saldo (Firebase); o texto das suas ações, só depois do seu "Concordo", vai pelo nosso servidor ao OpenRouter e aos provedores de IA; anúncios opcionais (Google AdMob) com consentimento onde a lei exige.</li>
+  <li>A narração é gerada por IA e não é revisada antes. O app é para maiores de 18 anos.</li>
+ </ul>
+ <div class="links"><a href="https://vorath-8199b.web.app/privacidade">Política de Privacidade</a><a href="https://vorath-8199b.web.app/termos">Termos</a><a href="https://vorath-8199b.web.app/suporte">Suporte e exclusão de conta</a></div>
+</div></section>
+<section class="bg-amarelo final">
+ <img class="mancha" src="img/mancha.svg" alt="" style="opacity:1">
+ <div class="wrap" style="position:relative;z-index:1">
+  <h2 class="alca">Sente à <span data-selecao>mesa</span></h2>
+  <div class="cta-row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.paulo.vorath_rpg">Baixar na Google Play</a></div>
+  <div class="alca letreiro" data-letreiro aria-label="D20, Mestre de IA, ficha viva, 7 idiomas"><span>D20 · MESTRE DE IA · FICHA VIVA · 7 IDIOMAS · </span><span aria-hidden="true">D20 · MESTRE DE IA · FICHA VIVA · 7 IDIOMAS · </span></div>
+  <div class="links"><a href="https://vorath-8199b.web.app/">Site oficial</a><a href="https://vorath-8199b.web.app/apresentacao/">Apresentação</a><a href="https://youtu.be/UDsYcH6cfBI">Trailer</a><a href="https://paulocodex.com/vorath">Página no PauloCodex</a><a href="https://github.com/Paulothedeveloper/Vorath-showcase#english">English</a></div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><img src="img/paulocodex-horizontal-branco.svg" alt="paulocodex" width="150" height="50"><p>Vitrine aberta do Vorath: só capturas e informações, sem código-fonte. Google Play é marca da Google LLC; App Store e iPhone, da Apple Inc.</p></div></footer>
+<dialog id="zoom" aria-label="Tela ampliada"><button type="button" id="fechar">Fechar</button><img alt="" id="zoomimg"></dialog>
+<script src="motion.js" defer></script>
+<script>
+(function(){var d=document.getElementById('zoom'),i=document.getElementById('zoomimg');if(!d.showModal){return}
+document.querySelectorAll('.gallery button').forEach(function(b){b.addEventListener('click',function(){i.src=b.dataset.src;i.alt=b.dataset.alt;d.showModal()})});
+document.getElementById('fechar').addEventListener('click',function(){d.close()});
+d.addEventListener('click',function(e){if(e.target===d||e.target===i){d.close()}});})();
+</script>
+</body>
+</html>

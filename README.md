@@ -2,6 +2,8 @@
 
 <img src="assets/social-preview.png" alt="Vorath RPG: sua mesa de RPG, o Mestre é uma IA" width="760" />
 
+<img src="assets/banner-motion.gif" alt="Animação: uma caixa de seleção desenha as alças em volta de IA e um cursor azul aponta para ela." width="760" />
+
 # Vorath RPG
 
 **[Português](#português) · [English](#english)**

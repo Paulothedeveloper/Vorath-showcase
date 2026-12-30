@@ -1,0 +1,56 @@
+/* motion-kit PauloCodex — movimento dos showcases. Vanilla, sem CDN.
+   Regra: conteúdo visível por padrão; sem JS ou com movimento reduzido, tudo aparece pronto.
+   Uma curva só (--ease, sem quique). Cada movimento mostra uma função; nada só decorativo. */
+:root{--ease:cubic-bezier(.16,1,.3,1);--mo-az:#5B23FF;--mo-am:#E4FF30;--mo-tinta:#362F4F}
+
+/* data-selecao: caixa de seleção com alças. O quadro se abre e as quatro alças pulam uma a uma.
+   Valores: "az" (quadro azul) | "cheio" (preenchido, como h2 em). Marcação: <span data-selecao>texto</span> */
+[data-selecao]{--c:currentColor;position:relative;display:inline-block;padding:.2em .24em .26em;margin-left:.12em;border:.09em solid var(--c);line-height:1.05}
+[data-selecao~=az]{--c:var(--mo-az)}
+[data-selecao~=cheio]{background:var(--mo-az);color:#fff;border-color:var(--mo-az);--c:var(--mo-tinta)}
+[data-selecao]::before,[data-selecao]::after,[data-selecao]>i::before,[data-selecao]>i::after{content:"";position:absolute;width:.3em;height:.3em;background:var(--c)}
+[data-selecao]::before{left:-.19em;top:-.19em}[data-selecao]::after{right:-.19em;top:-.19em}
+[data-selecao]>i::before{left:-.19em;bottom:-.19em}[data-selecao]>i::after{right:-.19em;bottom:-.19em}
+
+/* data-reveal: o item só sobe, nunca nasce do zero (opacidade fica 1). data-reveal="2" escalona (80 ms por número) */
+.mo [data-reveal]:not(.in){transform:translateY(28px)}
+.mo [data-reveal]{transition:transform .8s var(--ease) calc(var(--i,0)*80ms)}
+
+/* o quadro desenha de um canto até o outro, depois as alças */
+.mo [data-selecao]:not(.in){clip-path:inset(0 60% 60% 0)}
+.mo [data-selecao].in{clip-path:inset(-.4em);animation:mo-abre .9s var(--ease) both}
+.mo [data-selecao]:not(.in)::before,.mo [data-selecao]:not(.in)::after,.mo [data-selecao]:not(.in)>i::before,.mo [data-selecao]:not(.in)>i::after{transform:scale(0)}
+.mo [data-selecao]::before,.mo [data-selecao]::after,.mo [data-selecao]>i::before,.mo [data-selecao]>i::after{transition:transform .3s var(--ease)}
+.mo [data-selecao].in::before{transition-delay:.55s}.mo [data-selecao].in::after{transition-delay:.65s}
+.mo [data-selecao].in>i::before{transition-delay:.75s}.mo [data-selecao].in>i::after{transition-delay:.85s}
+@keyframes mo-abre{from{clip-path:inset(0 60% 60% 0)}to{clip-path:inset(-.4em)}}
+
+/* data-contador: o número abre (largura 50%→100% em fonte com eixo wdth, ex.: Alça) e conta até o valor */
+.mo [data-contador]{display:inline-block;font-variant-numeric:tabular-nums;transition:font-stretch .9s var(--ease)}
+.mo [data-contador]:not(.in){font-stretch:50%}
+
+/* data-cursor: cursor azul + moldura que viajam até o item apontado (criados pelo JS) */
+.mo-mira,.mo-cur{position:fixed;left:0;top:0;z-index:15;pointer-events:none;opacity:0;transition:transform .6s var(--ease),width .6s var(--ease),height .6s var(--ease),opacity .25s}
+.mo-mira{border:3px solid var(--mo-az)}.mo-mira.on,.mo-cur.on{opacity:1}
+.mo-mira b{position:absolute;width:13px;height:13px;background:var(--mo-az)}
+.mo-mira b:nth-child(1){left:-8px;top:-8px}.mo-mira b:nth-child(2){right:-8px;top:-8px}.mo-mira b:nth-child(3){left:-8px;bottom:-8px}.mo-mira b:nth-child(4){right:-8px;bottom:-8px}
+.mo-cur{width:33px;height:39px;background-repeat:no-repeat;background-size:33px 39px}
+.mo-cur span{position:absolute;left:26px;top:30px;padding:2px 8px;background:var(--mo-az);color:#fff;font:700 13px/1.4 system-ui,sans-serif;white-space:nowrap}
+
+/* data-letreiro: faixa em laço (duas cópias do texto, a 2ª com aria-hidden). Tem botão de pausa (WCAG 2.2.2) */
+[data-letreiro]{overflow:hidden;display:flex;white-space:nowrap}
+[data-letreiro]>span{flex:none;padding-right:.5em}
+.mo-pausa{display:block;margin:10px 0 0;min-height:44px;padding:8px 16px;border:2px solid currentColor;background:none;color:inherit;font:700 1rem/1.2 system-ui,sans-serif;cursor:pointer}
+@media(prefers-reduced-motion:no-preference){[data-letreiro]>span{animation:mo-marq 26s linear infinite}[data-letreiro].parado>span{animation-play-state:paused}}
+@keyframes mo-marq{to{transform:translateX(-100%)}}
+
+/* data-pilha: o cartão seguinte passa por cima (cartões precisam de fundo opaco). "tela" = cada um ocupa a tela no celular */
+@media(min-width:621px) and (prefers-reduced-motion:no-preference){[data-pilha]>*{position:sticky;top:calc(80px + var(--i,0)*12px)}}
+@media(max-width:620px) and (prefers-reduced-motion:no-preference){[data-pilha]>*{position:sticky;top:calc(56px + var(--i,0)*10px)}[data-pilha~=tela]>*{min-height:calc(100svh - 56px)}}
+
+/* movimento reduzido: tudo desligado, estado final pronto. Foco e contraste ficam como a página os define */
+@media(prefers-reduced-motion:reduce){
+ [data-reveal],[data-selecao],[data-selecao]::before,[data-selecao]::after,[data-selecao]>i::before,[data-selecao]>i::after,[data-contador],[data-letreiro]>span{transition:none!important;animation:none!important;transform:none!important;clip-path:none!important;font-stretch:100%!important}
+ .mo-mira,.mo-cur,.mo-pausa{display:none!important}
+ [data-pilha]>*{position:static!important}
+}
